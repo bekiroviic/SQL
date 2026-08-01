@@ -1,0 +1,11 @@
+# Bölüm 1
+
+SELECT
+
+FROM
+
+ORDER BY
+
+DISTINCT
+
+LIMIT
